@@ -1,0 +1,199 @@
+2026-02-09 20:46:05,154 [INFO] data.excel_manager: Arquivo criado: C:\Users\heito\Documents\Lucas\live_vendas\produtos_live.xlsx
+2026-02-09 20:46:05,202 [INFO] data.excel_manager: Arquivo criado: C:\Users\heito\Documents\Lucas\live_vendas\clientes_live.xlsx
+2026-02-09 20:46:05,221 [INFO] app: Aplicacao Live Vendas iniciada.
+2026-02-09 20:46:40,259 [INFO] app: Aplicacao Live Vendas iniciada.
+2026-02-09 20:46:40,337 [INFO] data.excel_manager: Produtos carregados: 0 itens
+2026-02-09 20:46:40,389 [INFO] data.excel_manager: Clientes carregados: 0
+2026-02-09 20:46:40,649 [INFO] data.excel_manager: Clientes carregados: 0
+2026-02-09 20:46:40,658 [INFO] data.excel_manager: Backup criado: C:\Users\heito\Documents\Lucas\live_vendas\data\backups\20260209_204640_clientes_live.xlsx
+2026-02-09 20:46:40,708 [INFO] data.excel_manager: Cliente adicionado: Maria Silva
+2026-02-09 20:46:40,710 [INFO] data.excel_manager: Backup criado: C:\Users\heito\Documents\Lucas\live_vendas\data\backups\20260209_204640_produtos_live.xlsx
+2026-02-09 20:46:40,748 [INFO] data.excel_manager: Produto adicionado: P001 - Camiseta
+2026-02-09 20:46:40,800 [INFO] data.excel_manager: Produtos carregados: 1 itens
+2026-02-09 20:46:40,809 [INFO] data.excel_manager: Produtos carregados: 1 itens
+2026-02-09 20:46:40,810 [INFO] services.order_service: Item adicionado: P001 x3 para Maria Silva
+2026-02-09 20:46:40,855 [INFO] data.excel_manager: Clientes carregados: 1
+2026-02-09 20:46:41,059 [INFO] services.order_service: Relatório gerado: C:\Users\heito\Documents\Lucas\live_vendas\pedidos_live_2026-02-09.xlsx
+2026-02-09 20:48:31,226 [INFO] data.excel_manager: Arquivo criado: c:\Users\heito\Documents\Lucas\live_vendas\produtos_live.xlsx
+2026-02-09 20:48:31,235 [INFO] data.excel_manager: Arquivo criado: c:\Users\heito\Documents\Lucas\live_vendas\clientes_live.xlsx
+2026-02-09 20:48:31,245 [INFO] app: Aplicacao Live Vendas iniciada.
+2026-02-09 20:48:31,321 [INFO] data.excel_manager: Produtos carregados: 0 itens
+2026-02-09 20:48:31,360 [INFO] data.excel_manager: Clientes carregados: 0
+2026-02-09 20:48:31,430 [INFO] data.excel_manager: Backup criado: c:\Users\heito\Documents\Lucas\live_vendas\data\backups\20260209_204831_clientes_live.xlsx
+2026-02-09 20:48:31,472 [INFO] data.excel_manager: Cliente adicionado: Ana Costa
+2026-02-09 20:48:31,529 [INFO] data.excel_manager: Backup criado: c:\Users\heito\Documents\Lucas\live_vendas\data\backups\20260209_204831_clientes_live.xlsx
+2026-02-09 20:48:31,577 [INFO] data.excel_manager: Cliente adicionado: Bruno Lima
+2026-02-09 20:48:31,629 [INFO] data.excel_manager: Backup criado: c:\Users\heito\Documents\Lucas\live_vendas\data\backups\20260209_204831_clientes_live.xlsx
+2026-02-09 20:48:31,676 [INFO] data.excel_manager: Cliente adicionado: Carla Santos
+2026-02-09 20:48:31,717 [INFO] data.excel_manager: Clientes carregados: 3
+2026-02-09 20:48:31,726 [INFO] data.excel_manager: Clientes carregados: 3
+2026-02-09 20:48:31,730 [INFO] data.excel_manager: Backup criado: c:\Users\heito\Documents\Lucas\live_vendas\data\backups\20260209_204831_clientes_live.xlsx
+2026-02-09 20:48:31,778 [INFO] data.excel_manager: Cliente atualizado: Ana Costa -> Ana Costa Silva
+2026-02-09 20:48:31,781 [INFO] data.excel_manager: Backup criado: c:\Users\heito\Documents\Lucas\live_vendas\data\backups\20260209_204831_produtos_live.xlsx
+2026-02-09 20:48:31,829 [INFO] data.excel_manager: Produto adicionado: P01 - Camiseta
+2026-02-09 20:48:31,833 [INFO] data.excel_manager: Backup criado: c:\Users\heito\Documents\Lucas\live_vendas\data\backups\20260209_204831_produtos_live.xlsx
+2026-02-09 20:48:31,896 [INFO] data.excel_manager: Produto adicionado: P02 - Bone
+2026-02-09 20:48:31,898 [INFO] data.excel_manager: Backup criado: c:\Users\heito\Documents\Lucas\live_vendas\data\backups\20260209_204831_produtos_live.xlsx
+2026-02-09 20:48:31,981 [INFO] data.excel_manager: Produto adicionado: P03 - Calca
+2026-02-09 20:48:31,986 [INFO] data.excel_manager: Backup criado: c:\Users\heito\Documents\Lucas\live_vendas\data\backups\20260209_204831_produtos_live.xlsx
+2026-02-09 20:48:32,082 [INFO] data.excel_manager: Produto atualizado: P01
+2026-02-09 20:48:32,136 [INFO] data.excel_manager: Produtos carregados: 3 itens
+2026-02-09 20:48:32,138 [INFO] services.order_service: Item adicionado: P01 x2 para Ana Costa Silva
+2026-02-09 20:48:32,154 [INFO] data.excel_manager: Produtos carregados: 3 itens
+2026-02-09 20:48:32,155 [INFO] services.order_service: Item adicionado: P02 x1 para Ana Costa Silva
+2026-02-09 20:48:32,169 [INFO] data.excel_manager: Produtos carregados: 3 itens
+2026-02-09 20:48:32,170 [INFO] services.order_service: Item adicionado: P03 x3 para Bruno Lima
+2026-02-09 20:48:32,175 [INFO] services.order_service: Item removido: P02 do pedido de Ana Costa Silva
+2026-02-09 20:48:32,235 [INFO] data.excel_manager: Clientes carregados: 3
+2026-02-09 20:48:32,498 [INFO] services.order_service: Relatório gerado: c:\Users\heito\Documents\Lucas\live_vendas\pedidos_live_2026-02-09.xlsx
+2026-02-09 20:48:32,557 [INFO] data.excel_manager: Produtos carregados: 3 itens
+2026-02-09 20:48:32,559 [INFO] services.order_service: Sessão limpa.
+2026-02-09 20:48:32,579 [INFO] data.excel_manager: Backup criado: c:\Users\heito\Documents\Lucas\live_vendas\data\backups\20260209_204832_produtos_live.xlsx
+2026-02-09 20:50:19,936 [INFO] __main__: Aplicacao Live Vendas iniciada.
+2026-02-09 20:50:20,262 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-09 20:50:20,263 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2026-02-09 20:50:20,266 [INFO] werkzeug:  * Restarting with stat
+2026-02-09 20:50:22,514 [INFO] __main__: Aplicacao Live Vendas iniciada.
+2026-02-09 20:50:22,545 [WARNING] werkzeug:  * Debugger is active!
+2026-02-09 20:50:22,551 [INFO] werkzeug:  * Debugger PIN: 570-750-051
+2026-02-09 20:50:26,569 [INFO] data.excel_manager: Produtos carregados: 3 itens
+2026-02-09 20:50:26,589 [INFO] data.excel_manager: Clientes carregados: 3
+2026-02-09 20:50:26,614 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 20:50:26] "GET / HTTP/1.1" 200 -
+2026-02-09 20:50:26,684 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 20:50:26] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-02-09 20:50:27,072 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 20:50:27] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-09 20:50:42,484 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 20:50:42] "GET /pedidos HTTP/1.1" 200 -
+2026-02-09 20:50:42,738 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 20:50:42] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-09 20:50:42,860 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 20:50:42] "GET /static/js/orders.js HTTP/1.1" 200 -
+2026-02-09 20:50:43,191 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 20:50:43] "GET /api/pedidos/resumo HTTP/1.1" 200 -
+2026-02-09 20:50:43,219 [INFO] data.excel_manager: Clientes carregados: 3
+2026-02-09 20:50:43,220 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 20:50:43] "GET /api/clientes HTTP/1.1" 200 -
+2026-02-09 20:50:43,249 [INFO] data.excel_manager: Produtos carregados: 3 itens
+2026-02-09 20:50:43,251 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 20:50:43] "GET /api/produtos HTTP/1.1" 200 -
+2026-02-09 20:50:50,549 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 20:50:50] "GET /api/pedidos/Bruno%20Lima HTTP/1.1" 200 -
+2026-02-09 20:51:21,419 [INFO] data.excel_manager: Produtos carregados: 3 itens
+2026-02-09 20:51:21,422 [INFO] services.order_service: Item adicionado: P02 x1 para Bruno Lima
+2026-02-09 20:51:21,424 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 20:51:21] "POST /api/pedidos/Bruno%20Lima/itens HTTP/1.1" 200 -
+2026-02-09 20:51:21,659 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 20:51:21] "GET /api/pedidos/Bruno%20Lima HTTP/1.1" 200 -
+2026-02-09 20:51:21,752 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 20:51:21] "GET /api/pedidos/resumo HTTP/1.1" 200 -
+2026-02-09 20:51:28,285 [INFO] data.excel_manager: Clientes carregados: 3
+2026-02-09 20:51:28,507 [INFO] services.order_service: Relatório gerado: C:\Users\heito\Documents\Lucas\live_vendas\pedidos_live_2026-02-09.xlsx
+2026-02-09 20:51:28,509 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 20:51:28] "POST /api/pedidos/relatorio HTTP/1.1" 200 -
+2026-02-09 20:51:28,855 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 20:51:28] "GET /api/pedidos/relatorio/download HTTP/1.1" 200 -
+2026-02-09 20:51:49,558 [INFO] data.excel_manager: Produtos carregados: 3 itens
+2026-02-09 20:51:49,579 [INFO] data.excel_manager: Clientes carregados: 3
+2026-02-09 20:51:49,581 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 20:51:49] "GET / HTTP/1.1" 200 -
+2026-02-09 20:51:49,681 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 20:51:49] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-09 20:52:01,263 [INFO] data.excel_manager: Produtos carregados: 3 itens
+2026-02-09 20:52:01,288 [INFO] data.excel_manager: Clientes carregados: 3
+2026-02-09 20:52:01,289 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 20:52:01] "POST /api/atualizar HTTP/1.1" 200 -
+2026-02-09 20:52:04,389 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 20:52:04] "GET /pedidos HTTP/1.1" 200 -
+2026-02-09 20:52:04,703 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 20:52:04] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-09 20:52:04,750 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 20:52:04] "[36mGET /static/js/orders.js HTTP/1.1[0m" 304 -
+2026-02-09 20:52:05,082 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 20:52:05] "GET /api/pedidos/resumo HTTP/1.1" 200 -
+2026-02-09 20:52:05,107 [INFO] data.excel_manager: Clientes carregados: 3
+2026-02-09 20:52:05,108 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 20:52:05] "GET /api/clientes HTTP/1.1" 200 -
+2026-02-09 20:52:05,136 [INFO] data.excel_manager: Produtos carregados: 3 itens
+2026-02-09 20:52:05,137 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 20:52:05] "GET /api/produtos HTTP/1.1" 200 -
+2026-02-09 20:53:13,800 [INFO] data.excel_manager: Backup criado: C:\Users\heito\Documents\Lucas\live_vendas\data\backups\20260209_205313_produtos_live.xlsx
+2026-02-09 20:53:13,891 [INFO] data.excel_manager: Produto adicionado: teste01 - Planta
+2026-02-09 20:53:13,892 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 20:53:13] "POST /api/produtos HTTP/1.1" 200 -
+2026-02-09 20:53:14,134 [INFO] data.excel_manager: Produtos carregados: 4 itens
+2026-02-09 20:53:14,136 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 20:53:14] "GET /api/produtos HTTP/1.1" 200 -
+2026-02-09 20:57:55,464 [INFO] werkzeug:  * Detected change in 'C:\\Users\\heito\\Documents\\Lucas\\live_vendas\\config.py', reloading
+2026-02-09 20:57:55,735 [INFO] werkzeug:  * Restarting with stat
+2026-02-09 20:57:58,726 [INFO] services.order_service: Sessão restaurada: 1 clientes com pedidos
+2026-02-09 20:57:58,739 [INFO] __main__: Aplicacao Live Vendas iniciada.
+2026-02-09 20:57:58,780 [WARNING] werkzeug:  * Debugger is active!
+2026-02-09 20:57:58,785 [INFO] werkzeug:  * Debugger PIN: 570-750-051
+2026-02-09 20:58:20,061 [INFO] werkzeug:  * Detected change in 'C:\\Users\\heito\\Documents\\Lucas\\live_vendas\\app.py', reloading
+2026-02-09 20:58:20,364 [INFO] werkzeug:  * Restarting with stat
+2026-02-09 20:58:23,233 [INFO] services.order_service: Sessão restaurada: 1 clientes com pedidos
+2026-02-09 20:58:23,255 [INFO] __main__: Aplicacao Live Vendas iniciada.
+2026-02-09 20:58:23,300 [WARNING] werkzeug:  * Debugger is active!
+2026-02-09 20:58:23,304 [INFO] werkzeug:  * Debugger PIN: 570-750-051
+2026-02-09 20:58:37,504 [INFO] werkzeug:  * Detected change in 'C:\\Users\\heito\\Documents\\Lucas\\live_vendas\\app.py', reloading
+2026-02-09 20:58:37,725 [INFO] werkzeug:  * Restarting with stat
+2026-02-09 20:58:40,481 [INFO] services.order_service: Sessão restaurada: 1 clientes com pedidos
+2026-02-09 20:58:40,492 [INFO] __main__: Aplicacao Live Vendas iniciada.
+2026-02-09 20:58:40,524 [WARNING] werkzeug:  * Debugger is active!
+2026-02-09 20:58:40,530 [INFO] werkzeug:  * Debugger PIN: 570-750-051
+2026-02-09 20:58:58,785 [INFO] werkzeug:  * Detected change in 'C:\\Users\\heito\\Documents\\Lucas\\live_vendas\\app.py', reloading
+2026-02-09 20:58:59,088 [INFO] werkzeug:  * Restarting with stat
+2026-02-09 20:59:02,198 [INFO] services.order_service: Sessão restaurada: 1 clientes com pedidos
+2026-02-09 20:59:02,225 [INFO] __main__: Aplicacao Live Vendas iniciada.
+2026-02-09 20:59:02,275 [WARNING] werkzeug:  * Debugger is active!
+2026-02-09 20:59:02,282 [INFO] werkzeug:  * Debugger PIN: 570-750-051
+2026-02-09 21:00:06,092 [INFO] werkzeug:  * Detected change in 'C:\\Users\\heito\\Documents\\Lucas\\live_vendas\\config.py', reloading
+2026-02-09 21:00:06,307 [INFO] werkzeug:  * Restarting with stat
+2026-02-09 21:00:09,558 [INFO] services.order_service: Sessão restaurada: 1 clientes com pedidos
+2026-02-09 21:00:09,577 [INFO] __main__: Aplicacao Live Vendas iniciada.
+2026-02-09 21:00:09,623 [WARNING] werkzeug:  * Debugger is active!
+2026-02-09 21:00:09,627 [INFO] werkzeug:  * Debugger PIN: 570-750-051
+2026-02-09 21:05:14,174 [INFO] services.order_service: Sessão restaurada: 1 clientes com pedidos
+2026-02-09 21:05:14,195 [INFO] __main__: Aplicacao Live Vendas iniciada.
+2026-02-09 21:05:14,310 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-09 21:05:14,310 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2026-02-09 21:05:14,314 [INFO] werkzeug:  * Restarting with stat
+2026-02-09 21:05:16,183 [INFO] services.order_service: Sessão restaurada: 1 clientes com pedidos
+2026-02-09 21:05:16,192 [INFO] __main__: Aplicacao Live Vendas iniciada.
+2026-02-09 21:05:16,230 [WARNING] werkzeug:  * Debugger is active!
+2026-02-09 21:05:16,236 [INFO] werkzeug:  * Debugger PIN: 570-750-051
+2026-02-09 21:05:20,712 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:05:20] "[32mGET /pedidos HTTP/1.1[0m" 302 -
+2026-02-09 21:05:20,771 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:05:20] "GET /login?next=/pedidos HTTP/1.1" 200 -
+2026-02-09 21:05:20,969 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:05:20] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-09 21:05:27,497 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:05:27] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-02-09 21:05:27,532 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:05:27] "GET /pedidos HTTP/1.1" 200 -
+2026-02-09 21:05:27,743 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:05:27] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-09 21:05:27,906 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:05:27] "[36mGET /static/js/orders.js HTTP/1.1[0m" 304 -
+2026-02-09 21:05:28,238 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:05:28] "GET /api/pedidos/resumo HTTP/1.1" 200 -
+2026-02-09 21:05:28,309 [INFO] data.excel_manager: Clientes carregados: 3
+2026-02-09 21:05:28,310 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:05:28] "GET /api/clientes HTTP/1.1" 200 -
+2026-02-09 21:05:28,343 [INFO] data.excel_manager: Produtos carregados: 4 itens
+2026-02-09 21:05:28,344 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:05:28] "GET /api/produtos HTTP/1.1" 200 -
+2026-02-09 21:08:39,298 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:08:39] "GET /api/pedidos/Bruno%20Lima HTTP/1.1" 200 -
+2026-02-09 21:08:42,430 [INFO] data.excel_manager: Backup criado: C:\Users\heito\Documents\Lucas\live_vendas\data\backups\20260209_210842_clientes_live.xlsx
+2026-02-09 21:08:42,511 [INFO] data.excel_manager: Cliente removido: Bruno Lima
+2026-02-09 21:08:42,512 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:08:42] "DELETE /api/clientes/Bruno%20Lima HTTP/1.1" 200 -
+2026-02-09 21:08:42,904 [INFO] data.excel_manager: Clientes carregados: 2
+2026-02-09 21:08:42,906 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:08:42] "GET /api/clientes HTTP/1.1" 200 -
+2026-02-09 21:08:44,616 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:08:44] "GET /api/pedidos/Ana%20Costa%20Silva HTTP/1.1" 200 -
+2026-02-09 21:08:51,258 [INFO] data.excel_manager: Backup criado: C:\Users\heito\Documents\Lucas\live_vendas\data\backups\20260209_210851_produtos_live.xlsx
+2026-02-09 21:08:51,328 [INFO] data.excel_manager: Produto removido: P01
+2026-02-09 21:08:51,330 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:08:51] "DELETE /api/produtos/P01 HTTP/1.1" 200 -
+2026-02-09 21:08:51,595 [INFO] data.excel_manager: Produtos carregados: 3 itens
+2026-02-09 21:08:51,597 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:08:51] "GET /api/produtos HTTP/1.1" 200 -
+2026-02-09 21:08:54,890 [INFO] data.excel_manager: Backup criado: C:\Users\heito\Documents\Lucas\live_vendas\data\backups\20260209_210854_produtos_live.xlsx
+2026-02-09 21:08:54,943 [INFO] data.excel_manager: Produto removido: P02
+2026-02-09 21:08:54,944 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:08:54] "DELETE /api/produtos/P02 HTTP/1.1" 200 -
+2026-02-09 21:08:55,213 [INFO] data.excel_manager: Produtos carregados: 2 itens
+2026-02-09 21:08:55,214 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:08:55] "GET /api/produtos HTTP/1.1" 200 -
+2026-02-09 21:09:38,181 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:09:38] "GET /pedidos HTTP/1.1" 200 -
+2026-02-09 21:09:38,225 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:09:38] "[36mGET /static/js/orders.js HTTP/1.1[0m" 304 -
+2026-02-09 21:09:38,447 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:09:38] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-09 21:09:38,814 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:09:38] "GET /api/pedidos/resumo HTTP/1.1" 200 -
+2026-02-09 21:09:38,855 [INFO] data.excel_manager: Clientes carregados: 142
+2026-02-09 21:09:38,857 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:09:38] "GET /api/clientes HTTP/1.1" 200 -
+2026-02-09 21:09:38,912 [INFO] data.excel_manager: Produtos carregados: 50 itens
+2026-02-09 21:09:38,914 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:09:38] "GET /api/produtos HTTP/1.1" 200 -
+2026-02-09 21:09:49,295 [INFO] data.excel_manager: Clientes carregados: 142
+2026-02-09 21:09:49,298 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:09:49] "GET /api/clientes?busca=ar HTTP/1.1" 200 -
+2026-02-09 21:09:49,907 [INFO] data.excel_manager: Clientes carregados: 142
+2026-02-09 21:09:49,908 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:09:49] "GET /api/clientes?busca=arle HTTP/1.1" 200 -
+2026-02-09 21:09:51,031 [INFO] data.excel_manager: Clientes carregados: 142
+2026-02-09 21:09:51,032 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:09:51] "GET /api/clientes?busca=arlete HTTP/1.1" 200 -
+2026-02-09 21:09:51,297 [INFO] data.excel_manager: Clientes carregados: 142
+2026-02-09 21:09:51,298 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:09:51] "GET /api/clientes?busca=arlete HTTP/1.1" 200 -
+2026-02-09 21:09:55,994 [INFO] data.excel_manager: Clientes carregados: 142
+2026-02-09 21:09:55,996 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:09:55] "GET /api/clientes HTTP/1.1" 200 -
+2026-02-09 21:10:00,638 [INFO] data.excel_manager: Clientes carregados: 142
+2026-02-09 21:10:00,640 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:10:00] "GET /api/clientes?busca=luiz HTTP/1.1" 200 -
+2026-02-09 21:10:04,915 [INFO] data.excel_manager: Clientes carregados: 142
+2026-02-09 21:10:04,917 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:10:04] "GET /api/clientes HTTP/1.1" 200 -
+2026-02-09 21:10:15,939 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:10:15] "GET /api/pedidos/Alex%20Jorge%20da%20Silva HTTP/1.1" 200 -
+2026-02-09 21:10:29,443 [INFO] data.excel_manager: Produtos carregados: 50 itens
+2026-02-09 21:10:29,448 [INFO] services.order_service: Item adicionado: K133 x3 para Alex Jorge da Silva
+2026-02-09 21:10:29,449 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:10:29] "POST /api/pedidos/Alex%20Jorge%20da%20Silva/itens HTTP/1.1" 200 -
+2026-02-09 21:10:29,770 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:10:29] "GET /api/pedidos/Alex%20Jorge%20da%20Silva HTTP/1.1" 200 -
+2026-02-09 21:10:30,033 [INFO] werkzeug: 127.0.0.1 - - [09/Feb/2026 21:10:30] "GET /api/pedidos/resumo HTTP/1.1" 200 -

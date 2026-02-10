@@ -1,0 +1,90 @@
+/* ── Geral ──────────────────────────────────────────── */
+body {
+    background-color: #f5f7fa;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* ── Navbar ─────────────────────────────────────────── */
+.navbar-brand {
+    font-size: 1.3rem;
+}
+
+/* ── Cards ──────────────────────────────────────────── */
+.card {
+    border: none;
+    border-radius: 0.75rem;
+    transition: box-shadow 0.2s;
+}
+
+.card:hover {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08) !important;
+}
+
+.card-header {
+    border-radius: 0.75rem 0.75rem 0 0 !important;
+    font-weight: 600;
+}
+
+/* ── Tabela de itens ───────────────────────────────── */
+.table th {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: #6c757d;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+/* ── Botões ─────────────────────────────────────────── */
+.btn {
+    border-radius: 0.5rem;
+}
+
+.btn-lg {
+    padding: 0.6rem 1.5rem;
+}
+
+/* ── Inputs ─────────────────────────────────────────── */
+.form-control:focus,
+.form-select:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.15rem rgba(13, 110, 253, 0.15);
+}
+
+/* ── Total badge ───────────────────────────────────── */
+#totalCliente {
+    font-size: 1.1rem;
+    min-width: 120px;
+    text-align: center;
+}
+
+/* ── Lista de resumo ───────────────────────────────── */
+.list-group-item {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+}
+
+/* ── Alertas ───────────────────────────────────────── */
+.alert {
+    border-radius: 0.5rem;
+    font-size: 0.95rem;
+}
+
+/* ── Responsividade ────────────────────────────────── */
+@media (max-width: 991px) {
+    .card-header h5 {
+        font-size: 1rem;
+    }
+
+    #totalCliente {
+        font-size: 0.95rem;
+    }
+}

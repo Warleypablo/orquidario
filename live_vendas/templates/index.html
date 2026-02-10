@@ -1,0 +1,123 @@
+{% extends "base.html" %}
+{% block title %}Inicio - Live Vendas{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        <div class="text-center mb-4">
+            <h1 class="display-5 fw-bold text-primary">
+                <i class="bi bi-camera-video-fill me-2"></i>Controle de Pedidos
+            </h1>
+            <p class="lead text-muted">Live de Vendas</p>
+        </div>
+
+        <!-- Data da Live -->
+        <div class="card shadow-sm mb-4">
+            <div class="card-body">
+                <h5 class="card-title"><i class="bi bi-calendar-event me-2"></i>Data da Live</h5>
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <input type="date" id="dataLive" class="form-control form-control-lg"
+                               value="{{ now }}" >
+                    </div>
+                    <div class="col-md-6 mt-2 mt-md-0">
+                        <small class="text-muted">Esta data sera usada no relatorio final</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cards informativos -->
+        <div class="row g-3 mb-4">
+            <div class="col-md-6">
+                <div class="card shadow-sm border-start border-4 border-success">
+                    <div class="card-body d-flex align-items-center">
+                        <div class="bg-success bg-opacity-10 rounded-circle p-3 me-3">
+                            <i class="bi bi-box-seam fs-3 text-success"></i>
+                        </div>
+                        <div>
+                            <h3 class="mb-0" id="qtdProdutos">{{ qtd_produtos }}</h3>
+                            <small class="text-muted">Produtos cadastrados</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card shadow-sm border-start border-4 border-info">
+                    <div class="card-body d-flex align-items-center">
+                        <div class="bg-info bg-opacity-10 rounded-circle p-3 me-3">
+                            <i class="bi bi-people-fill fs-3 text-info"></i>
+                        </div>
+                        <div>
+                            <h3 class="mb-0" id="qtdClientes">{{ qtd_clientes }}</h3>
+                            <small class="text-muted">Clientes cadastrados</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ações -->
+        <div class="card shadow-sm mb-4">
+            <div class="card-body">
+                <h5 class="card-title"><i class="bi bi-gear me-2"></i>Acoes</h5>
+                <div class="d-flex flex-wrap gap-2">
+                    <button class="btn btn-outline-primary" onclick="atualizarListas()">
+                        <i class="bi bi-arrow-clockwise me-1"></i>Recarregar listas do Excel
+                    </button>
+                    <a href="/pedidos" class="btn btn-primary">
+                        <i class="bi bi-cart-plus me-1"></i>Ir para Pedidos
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Info dos arquivos -->
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title"><i class="bi bi-file-earmark-excel me-2"></i>Arquivos de Cadastro</h5>
+                <p class="text-muted mb-2">
+                    Voce pode editar os cadastros diretamente nos arquivos Excel:
+                </p>
+                <ul class="list-unstyled">
+                    <li class="mb-1">
+                        <i class="bi bi-file-earmark-spreadsheet text-success me-1"></i>
+                        <code>produtos_live.xlsx</code> - Produtos
+                    </li>
+                    <li>
+                        <i class="bi bi-file-earmark-spreadsheet text-info me-1"></i>
+                        <code>clientes_live.xlsx</code> - Clientes
+                    </li>
+                </ul>
+                <small class="text-muted">Apos editar, clique em "Recarregar listas" para atualizar.</small>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    // Salvar data no localStorage para uso na página de pedidos
+    document.getElementById('dataLive').addEventListener('change', function() {
+        localStorage.setItem('dataLive', this.value);
+    });
+
+    // Carregar data salva
+    const savedDate = localStorage.getItem('dataLive');
+    if (savedDate) {
+        document.getElementById('dataLive').value = savedDate;
+    }
+
+    async function atualizarListas() {
+        try {
+            const data = await apiFetch('/api/atualizar', { method: 'POST' });
+            document.getElementById('qtdProdutos').textContent = data.qtd_produtos;
+            document.getElementById('qtdClientes').textContent = data.qtd_clientes;
+            showAlert(data.mensagem, 'success');
+        } catch (e) {
+            // Erro já tratado pelo apiFetch
+        }
+    }
+</script>
+{% endblock %}
